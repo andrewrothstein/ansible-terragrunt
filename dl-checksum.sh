@@ -43,6 +43,6 @@ dl_ver() {
     dl "$ver" "$lchecksums" windows amd64 .exe
 }
 
-for v in "${@:-v1.2.3}"; do
+for v in "${@:-v1.2.4}"; do
     dl_ver "$v"
 done

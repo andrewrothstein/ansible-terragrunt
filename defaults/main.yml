@@ -1,6 +1,6 @@
 ---
 # defaults file for terragrunt
-terragrunt_ver: v1.2.3
+terragrunt_ver: v1.2.4
 terragrunt_arch_map:
   386: 386
   arm64: arm64
@@ -4603,3 +4603,19 @@ terragrunt_checksums:
     windows_386: sha256:44889b69fed83424379b7511334bdfd630d50c2df851b1e77b4c1b33a76847e6
     # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.3/terragrunt_windows_amd64.exe
     windows_amd64: sha256:7e8cae89ae8edc73b97777a847367a85e83ef34cde4fcc5c7b44e1717d56bf91
+  # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/SHA256SUMS
+  v1.2.4:
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_darwin_amd64
+    darwin_amd64: sha256:bfc94dfdc57952b01168aa533a4a3108b7ff59fbf24e3b715815583fb91e90b8
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_darwin_arm64
+    darwin_arm64: sha256:6a61631afc9207326e34dc6eac2587f3ce4d20fa33d87f6c72a8d2e455b9ac2e
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_linux_386
+    linux_386: sha256:6e77d39117b638fe6af9dc7d93ec34f1bf0a10a6cf7409f6a2090567d354da66
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_linux_amd64
+    linux_amd64: sha256:333353b0cf5de257062f8794028f6dafe3c321782776b3ae8462954afa740bf7
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_linux_arm64
+    linux_arm64: sha256:4dcd248653a7570030e2c8ef9df81473ed0fb22854cc792a39710a43567d5539
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_386.exe
+    windows_386: sha256:ab3f3803c06b49ee98fbeb5311e9c35a5b9e987692c3337726aaf3b57f4f7b4e
+    # https://github.com/gruntwork-io/terragrunt/releases/download/v1.2.4/terragrunt_windows_amd64.exe
+    windows_amd64: sha256:abc2fe1a6969ea3649591a303e5296e98bfa5fa8bfd66c5ffe979635b6f4bc11
